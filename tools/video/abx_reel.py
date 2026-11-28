@@ -77,7 +77,7 @@ for k in range(1,5):
 im,d=base(); circ(im,d,doc,440,W//2,600)
 block(d,'د. رجب البربار',f(FR,72),930); block(d,'طبيب جراحة عامة والقدم السكري',f(FR,46),1030,GOLD)
 block(d,'وصل معنا على الواتساب',f(FB,62),1180)
-d.rounded_rectangle([150,1260,W-150,1400],radius=70,fill=(37,150,90)); d.text((W/2,1330),'0926162193',font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',72),fill=IVORY,anchor='mm')
+d.rounded_rectangle([150,1260,W-150,1400],radius=70,fill=(37,150,90)); d.text((W/2,1330),'0931210939',font=ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf',72),fill=IVORY,anchor='mm')
 block(d,'الرابط في أول تعليق',f(FB,52),1480,(200,205,215)); save(im,'e5')
 print('cards ok')
 
