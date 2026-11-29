@@ -4,6 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>مشروع الكوارغلية — فهرس الموقع</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#1f3f7a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="الكوارغلية">
 <style>
   body{font-family:"Noto Naskh Arabic","Tahoma",sans-serif;max-width:760px;margin:3rem auto;padding:0 1.2rem;line-height:1.8;color:#18223a;background:#f5f7fa}
   h1{color:#1f3f7a}
@@ -23,5 +29,10 @@
   <b>Claude Docs</b> — محتواها الفعلي محفوظ في خدمة كلود نفسها، لا في ملف HTML قابل للنقل مباشرة. لإضافتها هنا
   يجب تصديرها أولاً (Markdown/PDF) من كلود، ثم تحويلها لصفحات HTML منفصلة. هذا لم يتم بعد في هذا الدفع.
 </div>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("sw.js"));
+}
+</script>
 </body>
 </html>
