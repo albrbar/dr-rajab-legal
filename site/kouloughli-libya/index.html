@@ -1,0 +1,407 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>الكوارغلية في ليبيا</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;700&family=Noto+Naskh+Arabic:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<style>
+/* Layout: one reading column framed like an İznik tile panel — cobalt rules, coral for evidence marks; timeline as a ledger with a status column. */
+:root{
+  --bg:#f5f7fa; --surface:#ffffff; --ink:#18223a; --muted:#56607a; --line:#d5dbe6;
+  --cobalt:#1f3f7a; --turq:#1d7a78; --coral:#b8402c; --amber:#9a6a12; --violet:#6a4a8c;
+  --cobalt-soft:#e6ecf6; --turq-soft:#e2f1ef; --coral-soft:#f8e7e3; --amber-soft:#f7efdc; --violet-soft:#efe9f5;
+  --f-display:"Reem Kufi","Noto Naskh Arabic",Tahoma,sans-serif;
+  --f-body:"Noto Naskh Arabic","Amiri",Tahoma,serif;
+  --f-ui:"IBM Plex Sans Arabic",Tahoma,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0f1524; --surface:#161e31; --ink:#e7ebf3; --muted:#9aa4bb; --line:#2a3550;
+  --cobalt:#8fb0ec; --turq:#6cc7c2; --coral:#ee8f7c; --amber:#e2b763; --violet:#bfa2e0;
+  --cobalt-soft:#1b2846; --turq-soft:#15302f; --coral-soft:#3a1f1b; --amber-soft:#33290f; --violet-soft:#2a2138;
+  color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0f1524; --surface:#161e31; --ink:#e7ebf3; --muted:#9aa4bb; --line:#2a3550;
+  --cobalt:#8fb0ec; --turq:#6cc7c2; --coral:#ee8f7c; --amber:#e2b763; --violet:#bfa2e0;
+  --cobalt-soft:#1b2846; --turq-soft:#15302f; --coral-soft:#3a1f1b; --amber-soft:#33290f; --violet-soft:#2a2138;
+  color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.85;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 4rem}
+.wrap{max-width:860px;margin-inline:auto}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;line-height:1.35;margin:0}
+h2{font-size:1.75rem;color:var(--cobalt)}
+h3{font-size:1.15rem}
+p{margin:0}
+a{color:var(--cobalt);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+.ui{font-family:var(--f-ui)}
+.lt{direction:ltr;unicode-bidi:isolate;font-family:var(--f-ui);font-size:.92em}
+
+/* tile band */
+.band{height:14px;margin-inline:calc(-1 * max(16px,env(safe-area-inset-left,0px)));
+  background:
+   radial-gradient(circle at 50% 50%,var(--coral) 0 3px,transparent 3.5px) 0 0/28px 14px,
+   linear-gradient(90deg,var(--cobalt) 0 50%,var(--turq) 50% 100%) 0 0/28px 14px}
+
+header.hero{padding-block:2.6rem 1.8rem;display:grid;gap:1rem}
+.eyebrow{font-family:var(--f-ui);font-size:.82rem;letter-spacing:.04em;color:var(--turq);font-weight:600}
+.hero h1{font-size:clamp(2.4rem,7vw,3.6rem);color:var(--cobalt)}
+.hero h1 span{color:var(--coral)}
+.lede{font-size:1.12rem;max-width:62ch}
+.names{display:flex;flex-wrap:wrap;gap:.5rem;font-family:var(--f-ui);font-size:.85rem}
+.names span{border:1px solid var(--line);background:var(--surface);padding:.15rem .6rem;border-radius:4px}
+
+.years{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);background:var(--surface);margin-top:.6rem}
+.years div{padding:.7rem .6rem;border-inline-start:1px solid var(--line);display:grid;gap:.1rem}
+.years div:first-child{border-inline-start:0}
+.years b{font-family:var(--f-ui);font-size:1.35rem;color:var(--cobalt);font-variant-numeric:tabular-nums}
+.years small{font-family:var(--f-ui);font-size:.78rem;color:var(--muted);line-height:1.5}
+@media (max-width:620px){.years{grid-template-columns:repeat(2,1fr)}.years div{border-inline-start:0;border-top:1px solid var(--line)}.years div:nth-child(-n+2){border-top:0}.years div:nth-child(even){border-inline-start:1px solid var(--line)}.years div:last-child{grid-column:1/-1;border-inline-start:0}}
+
+nav.toc{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  display:flex;gap:1rem;overflow-x:auto;padding-block:.55rem;font-family:var(--f-ui);font-size:.88rem;white-space:nowrap}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav.toc a{text-decoration:none;color:var(--muted)}
+nav.toc a:hover{color:var(--cobalt)}
+
+section{padding-block:2.6rem 0;display:grid;gap:1.1rem}
+section > p{max-width:66ch}
+
+/* evidence tags */
+.tag{display:inline-block;font-family:var(--f-ui);font-size:.72rem;font-weight:600;padding:.05rem .45rem;border-radius:3px;vertical-align:.12em;white-space:nowrap}
+.t-doc{background:var(--turq-soft);color:var(--turq)}
+.t-inf{background:var(--amber-soft);color:var(--amber)}
+.t-loc{background:var(--violet-soft);color:var(--violet)}
+.t-con{background:var(--coral-soft);color:var(--coral)}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.6rem;font-family:var(--f-ui);font-size:.86rem;color:var(--muted)}
+.legend div{display:grid;gap:.25rem;padding:.7rem;border:1px solid var(--line);background:var(--surface)}
+sup.c{font-family:var(--f-ui);font-size:.7em}
+sup.c a{text-decoration:none}
+
+.callout{border:1px solid var(--line);border-inline-start:4px solid var(--coral);background:var(--surface);padding:1rem 1.1rem;display:grid;gap:.5rem}
+.callout.blue{border-inline-start-color:var(--cobalt)}
+.callout h3{font-size:1.05rem}
+
+.tbl{overflow-x:auto;border:1px solid var(--line);background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{text-align:start;padding:.6rem .75rem;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--f-ui);font-size:.8rem;color:var(--muted);font-weight:600;background:var(--cobalt-soft)}
+tr:last-child td{border-bottom:0}
+td.n{font-family:var(--f-ui);font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--cobalt);font-weight:600}
+
+/* timeline ledger */
+.era{font-family:var(--f-display);color:var(--turq);font-size:1.05rem;padding:.9rem .75rem .3rem;background:var(--bg)}
+.tl td:first-child{width:7.5rem}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:.75rem}
+.card{border:1px solid var(--line);background:var(--surface);padding:.9rem 1rem;display:grid;gap:.4rem;align-content:start}
+.card h3{color:var(--cobalt)}
+.card p{font-size:.95rem}
+
+/* tree */
+.treebar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-family:var(--f-ui);font-size:.88rem}
+.treebar input{flex:1 1 220px;min-width:0;font:inherit;padding:.5rem .7rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:4px}
+.treebar button{font:inherit;padding:.45rem .8rem;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:4px;cursor:pointer}
+.treebar button:hover{border-color:var(--cobalt)}
+.stat{color:var(--muted)}
+#tree{display:grid;gap:.4rem}
+details.tribe{border:1px solid var(--line);background:var(--surface)}
+details.tribe > summary{cursor:pointer;padding:.6rem .9rem;font-family:var(--f-display);font-size:1.08rem;color:var(--cobalt);display:flex;justify-content:space-between;gap:1rem;list-style:none}
+details.tribe > summary::-webkit-details-marker{display:none}
+details.tribe > summary::after{content:"+";font-family:var(--f-ui);color:var(--muted)}
+details.tribe[open] > summary::after{content:"−"}
+details.tribe > summary small{font-family:var(--f-ui);font-size:.78rem;color:var(--muted);margin-inline-start:auto}
+.tbody{padding:.2rem .9rem .9rem;display:grid;gap:.7rem}
+.lahma{border-inline-start:2px solid var(--turq);padding-inline-start:.75rem;display:grid;gap:.4rem}
+.lahma > .lname{font-family:var(--f-ui);font-weight:600;font-size:.92rem;color:var(--turq)}
+.lahma > .lname small{color:var(--muted);font-weight:400}
+.lahma .lahma{border-inline-start-color:var(--line)}
+.grp{display:flex;flex-wrap:wrap;gap:.3rem;align-items:baseline}
+.grp .gl{font-family:var(--f-ui);font-size:.75rem;color:var(--muted);width:100%}
+.chip{font-family:var(--f-ui);font-size:.84rem;padding:.1rem .5rem;border:1px solid var(--line);border-radius:3px;background:var(--bg)}
+.chip small{color:var(--muted);font-size:.72rem;margin-inline-start:.3rem}
+.chip.q{border-style:dashed;color:var(--amber)}
+.chip.hit{background:var(--coral-soft);border-color:var(--coral);color:var(--ink)}
+.lname.hit{background:var(--coral-soft)}
+.chip.d{border-color:var(--turq);border-style:solid;background:var(--turq-soft)}
+.chip.d::after{content:"1917";font-family:var(--f-ui);font-size:.62rem;color:var(--turq);margin-inline-start:.3rem;font-weight:600}
+.mk{font-family:var(--f-ui);font-size:.66rem;color:var(--turq);font-weight:600;background:var(--turq-soft);padding:0 .3rem;border-radius:3px;margin-inline-start:.4rem}
+details.city{border:1px solid var(--line);background:var(--surface)}
+details.city > summary{cursor:pointer;padding:.65rem .9rem;display:flex;flex-wrap:wrap;align-items:center;gap:.35rem .6rem;list-style:none}
+details.city > summary::-webkit-details-marker{display:none}
+details.city > summary .cn{font-family:var(--f-display);font-size:1.12rem;color:var(--cobalt)}
+details.city > summary .cp{font-family:var(--f-ui);font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+details.city > summary::after{content:"+";font-family:var(--f-ui);color:var(--muted);margin-inline-start:auto}
+details.city[open] > summary::after{content:"−"}
+.why{font-family:var(--f-ui);font-size:.82rem;color:var(--muted);line-height:1.7}
+.note{font-family:var(--f-ui);font-size:.8rem;color:var(--muted);background:var(--bg);padding:.4rem .6rem;border-radius:3px;line-height:1.7}
+.empty{font-family:var(--f-ui);color:var(--muted);padding:.6rem}
+
+ol.src{display:grid;gap:.55rem;padding-inline-start:1.4rem;font-size:.95rem;margin:0}
+ol.src li::marker{font-family:var(--f-ui);color:var(--muted)}
+.gaps{font-size:.95rem;display:grid;gap:.35rem;margin:0;padding-inline-start:1.2rem}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);font-family:var(--f-ui);font-size:.82rem;color:var(--muted)}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style>
+
+<div class="band" aria-hidden="true"></div>
+<div class="wrap" dir="rtl" lang="ar">
+
+<header class="hero">
+  <div class="eyebrow">ملف تعريفي · أرشيف مشروع الكوارغلية</div>
+  <h1>الكوارغلية <span>في ليبيا</span></h1>
+  <p class="lede">جماعة ليبية نشأت من زواج جنود الحامية العثمانية القادمين من الأناضول بنساء من أهل البلاد، ثم صارت طبقة عسكرية ذات امتيازات، حكمت إحدى أسرها طرابلس الغرب 124 سنة، وأُلغي تنظيمها رسمياً سنة 1892. هذه الصفحة تجمع ما يثبت بالمصدر، وتفصله عمّا هو استنتاج أو رواية محلية.</p>
+  <div class="names" aria-label="صيغ الاسم">
+    <span>الكوارغلية</span><span>الكراغلة</span><span>الكرغلي (مفرد)</span><span class="lt">Kuloğlu / Kuloğulları</span><span class="lt">Kouloughli</span><span class="lt">Qulughli</span>
+  </div>
+  <div class="years" role="list">
+    <div role="listitem"><b>1551</b><small>فتح طرابلس وبدء الحامية العثمانية</small></div>
+    <div role="listitem"><b>1711</b><small>أحمد القرمانلي يتولى الحكم</small></div>
+    <div role="listitem"><b>1835</b><small>عودة الحكم المباشر من إسطنبول</small></div>
+    <div role="listitem"><b>1892</b><small>إرادة سنية بإلغاء تنظيم الكراغلة</small></div>
+    <div role="listitem"><b>1912</b><small>معاهدة أوشي ونهاية السيادة العثمانية</small></div>
+  </div>
+</header>
+
+<nav class="toc ui" aria-label="أقسام الصفحة">
+  <a href="#method">منهج الصفحة</a><a href="#origin">الاسم والأصل</a><a href="#status">الامتيازات والتنظيم</a><a href="#timeline">الخط الزمني</a><a href="#places">أماكن الانتشار</a><a href="#tree">شجرة ليبيا</a><a href="#disputes">نقاط خلافية</a><a href="#sources">المصادر</a>
+</nav>
+
+<section id="method">
+  <h2>منهج الصفحة</h2>
+  <p>كل ادعاء مهم يحمل وسماً يبيّن درجة ثبوته، ورقماً يحيل إلى المصدر في آخر الصفحة.</p>
+  <div class="legend">
+    <div><span class="tag t-doc">موثق</span>منصوص عليه في مصدر أكاديمي أو وثيقة أرشيفية مذكورة.</div>
+    <div><span class="tag t-inf">استنتاج</span>قراءة مرجّحة تبنى على المصادر ولا ينص عليها مصدر صراحة.</div>
+    <div><span class="tag t-loc">رواية محلية</span>من سجلات الأنساب أو الذاكرة المتداولة، لم تُطابق بعد بوثيقة.</div>
+    <div><span class="tag t-con">متعارض</span>تختلف فيه المصادر، والخلاف مبيّن في قسم النقاط الخلافية.</div>
+  </div>
+  <div class="callout">
+    <h3>عن رقم «450 سنة»</h3>
+    <p>الحكم العثماني لطرابلس امتد من 1551 إلى 1912، أي نحو <b>361 سنة</b> <span class="tag t-doc">موثق</span><sup class="c"><a href="#s4">4</a>،<a href="#s9">9</a></sup>. أما وجود الكوارغلية كجماعة فمستمر من القرن السادس عشر إلى اليوم، أي قرابة <b>475 سنة</b> حتى 2026. فعبارة «450 سنة» تصح وصفاً لعمر الجماعة في ليبيا، ولا تصح وصفاً لمدة الحكم العثماني <span class="tag t-inf">استنتاج</span>.</p>
+  </div>
+</section>
+
+<section id="origin">
+  <h2>الاسم والأصل</h2>
+  <p>«قول أوغلو» تركيبة تركية من <span class="lt">kul</span> و<span class="lt">oğlu</span>، أي «ابن القُول». و«القُول» في الاصطلاح العثماني هو جندي «القابي قولو» المرتبط بالسلطان، وتنبّه المصادر إلى أن الكلمة هنا تعني الولاء للدولة لا الرق، فالكراغلة أحرار <span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup>.</p>
+  <p>في الدولة العثمانية عموماً كان «قول أوغلو» يعني ابن الإنكشاري الذي يخدم جندياً. لكن في ولايات الغرب الثلاث (الجزائر وتونس وطرابلس) صار يعني تحديداً أبناء الجنود الأتراك من نساء محليات، عربيات أو أمازيغيات أو أندلسيات الأصل <span class="tag t-doc">موثق</span><sup class="c"><a href="#s2">2</a></sup>.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>المرحلة</th><th>ما حدث</th><th>الثبوت</th></tr></thead>
+    <tbody>
+      <tr><td>التجنيد</td><td>بعد فتح ولايات الغرب احتاجت الدولة إلى جند من الأناضول، فنودي في إسطنبول وأنطاليا وموغلا وآيدن وإزمير بوعود معيشة مغرية، واشتُرط أن يكون المجند تركياً.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td>الخدمة</td><td>الإنكشاري لا يتزوج ما دام في الثكنة. بعد إتمام الخدمة يتزوج من بنات الأسر المحلية، وغالباً من الأسر الوجيهة.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td>الجيل الثاني</td><td>الأبناء يحملون ثقافة الأم ولغتها. يتكلمون العربية ويعيشون أعراف البلد، ويُعرفون في شمال أفريقيا بلقب «الأهالي الصادقة» لولائهم للسلطان.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td>الاندماج القبلي</td><td>في بيئة قبلية تقوم على النسب، انتظم الكراغلة في هيكل شبيه بالقبيلة (قبيلة ← لحمة ← عائلة)، وهو ما تعكسه شجرة مصراتة أدناه.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s10">10</a></sup> <span class="tag t-loc">رواية محلية</span></td></tr>
+    </tbody>
+  </table></div>
+  <div class="callout blue">
+    <h3>تنبيهان منهجيان</h3>
+    <p><b>1. الكرغلي ليس كل من في عروقه دم تركي.</b> يذكر جامي بايقورت أن قبائل عربية في الصحراء، مثل الورشفانة في العزيزية وعرب الشاطئ، سُمّيت «كول أوغلو» لأنها أُعفيت من الضرائب مقابل خدمة الضبط. فالاسم كان أحياناً صفة إدارية لا نسباً <span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup>.</p>
+    <p><b>2. درغوث باشا ليس كرغلياً بالتعريف.</b> وُلد في الأناضول ووصل إلى طرابلس قائداً بالغاً، فهو من جيل المؤسسين الذين انحدر من مثلهم الكراغلة، لا منهم. هذا مهم لسلسلة «قصص أبطال الكراغلة» في الأرشيف: الأدق أن يُقدَّم درغوث تمهيداً للسلسلة لا بطلاً كرغلياً <span class="tag t-inf">استنتاج</span><sup class="c"><a href="#s11">11</a></sup>.</p>
+  </div>
+</section>
+
+<section id="status">
+  <h2>الامتيازات والتنظيم</h2>
+  <p>في طرابلس تحديداً كان للكراغلة منصب لم يوجد في تونس ولا الجزائر: <b>باش آغا الكراغلة</b>، وكان جميعهم يتبعونه <span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup>.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>البند</th><th>التفصيل</th><th>المصدر</th></tr></thead>
+    <tbody>
+      <tr><td>الوظيفة</td><td>حفظ الأمن في الولاية، وجباية الضرائب بأمر الباش آغا. وكان كل منهم ملزماً بإعالة دابة ركوب.</td><td><sup class="c"><a href="#s1">1</a>،<a href="#s2">2</a></sup></td></tr>
+      <tr><td>السلاح المفضل</td><td>المدفعية (الطوبجية).</td><td><sup class="c"><a href="#s1">1</a>،<a href="#s2">2</a></sup></td></tr>
+      <tr><td>الأجر</td><td>راتب منتظم أثناء الخدمة، مع جراية يومية من زوج خبز.</td><td><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td>سقف الترقي</td><td>لا يتجاوزون رتبة «الچيوي» (<span class="lt">çivi</span>) المعادلة لرتبة «قول آغاسي»، ثم يتقاعدون قبل رتبة البكباشي.</td><td><sup class="c"><a href="#s2">2</a></sup></td></tr>
+      <tr><td>الضرائب</td><td>معفون من الضرائب مقابل الجباية والأمن، وقُدّرت قيمة الإعفاء بمليونين إلى ثلاثة ملايين قرش. فرمان بين يناير وفبراير 1850 أبقى أراضيهم خارج سجل الطابو وأعفاها من العُشر. أُلغيت الإعفاءات ابتداءً من 1866.</td><td><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td>الحرب</td><td>يتسلحون على نفقتهم ويلتحقون بالجيش وقت الحرب.</td><td><sup class="c"><a href="#s1">1</a></sup></td></tr>
+    </tbody>
+  </table></div>
+  <h3>أعداد تقديرية</h3>
+  <div class="tbl"><table>
+    <thead><tr><th>الفترة</th><th>العدد</th><th>النطاق</th><th>المصدر</th></tr></thead>
+    <tbody>
+      <tr><td>القرنان 16 و17</td><td class="n">≈ 15,000</td><td>الجزائر وتونس وطرابلس معاً</td><td>قره صبان 1960، عبر <sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td>النصف الثاني من القرن 19</td><td class="n">50,000–60,000</td><td>الولايات الثلاث</td><td>كاواس 2001، عبر <sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td>أواخر القرن 19</td><td class="n">≈ 30,000</td><td>طرابلس الغرب وحدها، منهم نحو 4,000 يتلقون تدريباً منتظماً</td><td>قول أوغلو 2008، عبر <sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td>1911–1912</td><td class="n">≈ 20,000</td><td>متطوعون كراغلة نظّمهم ضباط الاتحاد والترقي في حرب طرابلس</td><td>چاكال أوغلو 1999، عبر <sup class="c"><a href="#s1">1</a></sup> <span class="tag t-inf">رقم غير متحقق منه</span></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="timeline">
+  <h2>الخط الزمني</h2>
+  <div class="tbl"><table class="tl">
+    <thead><tr><th>التاريخ</th><th>الحدث</th><th>الثبوت</th></tr></thead>
+    <tbody>
+      <tr><td colspan="3" class="era">الفتح وتأسيس الحامية</td></tr>
+      <tr><td class="n">14–15 أغسطس 1551</td><td>أسطول سنان باشا، ومعه طورغود (درغوث) بأسطوله، يأخذ طرابلس من فرسان القديس يوحنا. مراد آغا، قائد تاجوراء، أول والٍ.</td><td><span class="tag t-con">متعارض في اليوم</span><sup class="c"><a href="#s4">4</a>،<a href="#s11">11</a></sup></td></tr>
+      <tr><td class="n">1556</td><td>درغوث يصل طرابلس بيلربياً، ويخضع القبائل للدولة خلال ولايته التي دامت نحو تسع سنوات.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s4">4</a></sup></td></tr>
+      <tr><td class="n">أوائل القرن 17</td><td>إنكشارية من إزمير وما حولها يُرسلون إلى طرابلس ويتزاوجون مع الأهالي. هذا هو تأريخ أرتوچ لنشأة الكراغلة.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td class="n">1603–1711</td><td>عهد «الدايات»: قادة ينتخبهم الإنكشارية، وتتصاعد مطالبة الكراغلة بالسلطة في أواخر القرن 17.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s7">7</a></sup></td></tr>
+      <tr><td class="n">1630–1633</td><td>للمقارنة: كراغلة الجزائر يُقصَون من الميليشيا، وفي اضطرابات 1633 يُقتل نحو 6,000 وتحترق 500 دار. مصير مختلف تماماً عن كراغلة طرابلس.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s2">2</a></sup></td></tr>
+      <tr><td colspan="3" class="era">العهد القرمانلي (1711–1835)</td></tr>
+      <tr><td class="n">29 يوليو 1711</td><td>أحمد بك القرمانلي، عامل المنشية والساحل، يستولي على حكم الولاية، ثم يعترف به السلطان أحمد الثالث. لم يحصل على لقب الباشوية إلا سنة 1722.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s3">3</a>،<a href="#s6">6</a></sup></td></tr>
+      <tr><td class="n">1711–1835</td><td>أسرة كرغلية تحكم 124 سنة بدعم الكراغلة والأسر الكبرى، مع تحالفات مع قبائل عربية. الحكم شبه مستقل، يعقد المعاهدات مع الدول الأوروبية والولايات المتحدة.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s6">6</a>،<a href="#s7">7</a>،<a href="#s9">9</a></sup></td></tr>
+      <tr><td class="n">بعد 1826</td><td>يوسف باشا يحلّ أوجاق الإنكشارية في الولاية تبعاً لإلغائه في إسطنبول، ويؤسس مكانه طابوراً من الكراغلة.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s2">2</a></sup></td></tr>
+      <tr><td class="n">1832–1835</td><td>يوسف باشا يطلب من الكراغلة المعفيين تقليدياً تمويل ديونه للتجار الفرنسيين، فيثورون ويلتفون حول حفيده محمد. حرب أهلية بين حزبين، وتنازل يوسف لابنه علي.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s5">5</a></sup></td></tr>
+      <tr><td colspan="3" class="era">العهد العثماني الثاني (1835–1911)</td></tr>
+      <tr><td class="n">25–28 مايو 1835</td><td>أسطول مصطفى نجيب باشا (22 سفينة ونحو 7,000 جندي) يصل طرابلس. يُعتقل علي القرمانلي، وينتحر محمد، ويفر أحمد إلى مالطا، ويُرحَّل باقي الأسرة إلى إسطنبول.</td><td><span class="tag t-con">متعارض في اليوم</span><sup class="c"><a href="#s3">3</a>،<a href="#s5">5</a></sup></td></tr>
+      <tr><td class="n">بعد 1835</td><td>يستمر تشغيل الكراغلة للأمن، ويزيد عددهم. صار الباش آغا يُختار من وجهائهم.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a>،<a href="#s2">2</a></sup></td></tr>
+      <tr><td class="n">1850</td><td>فرمان من السلطان عبد المجيد يُبقي أراضيهم خارج سجل الطابو ويعفيها من العُشر.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td class="n">1866</td><td>إلغاء الإعفاءات الضريبية وتحديد ضريبة على الكراغلة. وتشتد الحاجة للجباية بعد هزيمة 1877–1878 وتأسيس إدارة الديون العمومية في 1881.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td class="n">1882–1886</td><td>الوالي محمد زكي باشا يحاول تنظيم ميليشيا من الكراغلة والقبائل تحسباً لغزو إيطالي.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td class="n">1891</td><td>أربع لجان عسكرية ترسلها إسطنبول. اللجنة الثانية (24 يونيو) تقرر أن إحياء صنف الكراغلة غير ممكن، والرابعة (24 أغسطس) تؤكد أن إلغاءه لن يُحدث فراغاً أمنياً.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td class="n">يناير 1892</td><td>عبد الحميد الثاني يصادق على تأسيس «الألايات الحميدية» في طرابلس: طابوران في طرابلس وطابور في بنغازي.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td class="n">29 فبراير 1892</td><td>إرادة سنية بإلغاء تنظيم الكراغلة وإدخال أراضيهم في الطابو. في اليوم نفسه يحتج نحو 2,000، ويقتحم نحو 500 دار الحكومة، ويُجرح 11 جندياً و3 ضباط بالحجارة.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td class="n">26 ديسمبر 1892</td><td>إعلان في الجريدة الرسمية للولاية بحظر استعمال اسم «كول أوغلو».</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td class="n">1900</td><td>تعليق تنفيذ الإلغاء برغبة السلطان، الذي منح 11 من رؤساء الكراغلة زاروا إسطنبول 50,000 ليرة.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td class="n">1901–1904</td><td>إلغاء منصب الباش آغا بأمر الوالي حافظ محمد باشا (1901)، وانتقال أغلبهم إلى الألايات الحميدية (1902)، ثم تفريق مجموعة مسلحة منهم ونفي بعضهم إلى بنغازي في عهد رجب باشا (1904).</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup></td></tr>
+      <tr><td colspan="3" class="era">النهاية</td></tr>
+      <tr><td class="n">أكتوبر 1911</td><td>الغزو الإيطالي. بحسب چاكال أوغلو، استعان ضباط الاتحاد والترقي بالكراغلة رغم إلغاء تنظيمهم.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a>،<a href="#s9">9</a></sup></td></tr>
+      <tr><td class="n">18 أكتوبر 1912</td><td>معاهدة أوشي (لوزان الأولى) والتنازل العثماني عن طرابلس وبرقة لإيطاليا.</td><td><span class="tag t-doc">موثق</span><sup class="c"><a href="#s9">9</a></sup></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="places">
+  <h2>أماكن الانتشار</h2>
+  <p>الوثائق العثمانية التي اعتمدها أرتوچ تذكر نواحي المنشية والساحل والرقيعات والعزيزية وجهة مصراتة <span class="tag t-doc">موثق</span><sup class="c"><a href="#s1">1</a></sup>. وأقدم إحصاء مفصّل بالبطن والقرية هو سجل دي أغسطيني الإيطالي (1917، من إحصاءات 1913–1915)، ومنه الأرقام أدناه. هي حد أدنى، لأن عائلات كرغلية منفردة كانت مبعثرة داخل قبائل أخرى <span class="tag t-doc">موثق</span><sup class="c"><a href="#s12">12</a></sup>.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>المنطقة</th><th>العدد في السجل</th><th>ملاحظة</th></tr></thead>
+    <tbody>
+      <tr><td>مصراتة</td><td class="n">≈ 17,000</td><td>قرابة نصف الكراغلة. يصفهم السجل بأنهم «أقوى الكتل وأكثرها تماسكاً»، وسكان مصراتة صفّان: الأهالي والمرابطون في صف، والكراغلة في الآخر.</td></tr>
+      <tr><td>زليتن</td><td class="n">2,800</td><td>فرع «الكراغلية» من نحو 33 ألفاً، ومن المسارتة «الشراكسة، كراغلة قادمون من مصراتة».</td></tr>
+      <tr><td>الساحل الأحامد (الخمس)</td><td class="n">1,488</td><td>قبيلة «الكراغلية» من 15,345، ولحماتها تطابق الشجرة.</td></tr>
+      <tr><td>الزاوية</td><td class="n">566</td><td>«كراغلية العزّة» و«كراغلية علّة»، ويُلحق بهم أولاد موسى (943) وهم عرب أصلاً.</td></tr>
+      <tr><td>تاجوراء</td><td class="n">450</td><td>قبيلة «الكراغلية» من 6,440: العصامنة، العثامنة، أولاد التركي، الكاتب، الربائع.</td></tr>
+      <tr><td>الخمس (لبدة)</td><td class="n">162</td><td>غير مفصّلة.</td></tr>
+      <tr><td>جنزور</td><td class="n">140</td><td>من 7,230.</td></tr>
+      <tr><td>غريان</td><td class="n">100</td><td>أولاد مراد، «مستقرون في كهوف».</td></tr>
+      <tr><td>مدينة طرابلس والنواحي الأربع</td><td class="n">—</td><td>عائلات موسومة «كرغلية» داخل الأحياء، منها بن لارقة (من داي طرابلس سنة 1691) وبن وهاب وبن لامة والخوجة وبيزان.</td></tr>
+      <tr><td>بنغازي ودرنة</td><td class="n">4,250 (1931)</td><td>جماعتان «قادمتان من طرابلس الغرب» بحسب تريكاني. هذا يوفّق بين كاواس وقول أوغلو: لا تنظيم كرغلي أصلي في برقة، لكن وافدون استقروا فيها<sup class="c"><a href="#s13">13</a></sup>.</td></tr>
+      <tr><td><b>المجموع في طرابلس الغرب</b></td><td class="n">≈ 36,000</td><td>واحد من كل 16 ساكناً. إحصاء 1936 أعطى 35,062.</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="tree">
+  <h2>شجرة كوارغلية ليبيا</h2>
+  <p>نُسخت من خريطة ذهنية في تطبيق SimpleMind. المستويات: مدينة ← قبيلة ← لحمة ← عائلات. الخط الصغير بجانب الاسم مكان السكن، والإطار المنقّط مع ؟ قراءة غير مؤكدة. الأسماء ذات الإطار الأخضر وعلامة <span class="mk">1917</span> وردت في سجل دي أغسطيني، وما عداها <span class="tag t-loc">رواية محلية</span> حتى تُطابق<sup class="c"><a href="#s10">10</a>،<a href="#s12">12</a></sup>.</p>
+  <div class="treebar">
+    <label for="q" class="stat">ابحث عن عائلة أو لحمة:</label>
+    <input id="q" type="search" placeholder="مثال: باشاغا، العصامنة، بن حليم" autocomplete="off">
+    <button type="button" id="openAll">فتح الكل</button>
+    <button type="button" id="closeAll">طي الكل</button>
+    <span class="stat" id="stat"></span>
+  </div>
+  <div id="tree"></div>
+  <div class="callout blue">
+    <h3>كيف تُقرأ المطابقة</h3>
+    <p>وجود الاسم في سجل 1917 يثبت أن البنية والاسم قديمان ومسجلان، ولا يثبت أن كل عائلة في القبيلة من أب تركي. السجل نفسه يذكر عائلات «ملحقة» بقبائل كرغلية وهي من أصل آخر، مثل البهالة الملحقين بيدّر وأولاد موسى في الزاوية. القبيلة الكرغلية وحدة حلف وخدمة <span class="tag t-inf">استنتاج</span>.</p>
+  </div>
+</section>
+
+<section id="disputes">
+  <h2>نقاط خلافية تحتاج حسماً</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>المسألة</th><th>الرواية الأولى</th><th>الرواية الثانية</th><th>التقدير</th></tr></thead>
+    <tbody>
+      <tr><td>دور الكراغلة في انقلاب 1711</td><td>مانتران: أحمد القرمانلي استعان بالعرب في مواجهة الكراغلة<sup class="c"><a href="#s3">3</a></sup></td><td>كاواس: الكراغلة كانوا السند الأكبر لحكم الأسرة<sup class="c"><a href="#s2">2</a>،<a href="#s6">6</a></sup></td><td>قد يصح الاثنان على مرحلتين: صراع داخل الحامية عند الاستيلاء، ثم اعتماد على الكراغلة بعد التمكن <span class="tag t-inf">استنتاج</span></td></tr>
+      <tr><td>أصل القرمانليين</td><td>من «قرمان إيلي» في الأناضول، وهو «مرجّح بقوة» لا ثابت<sup class="c"><a href="#s3">3</a></sup></td><td>بعضهم يرجع جدهم إلى من قدم مع درغوث<sup class="c"><a href="#s3">3</a></sup></td><td>لا وثيقة نسب. النسب الوحيد المعاصر عند ابن غلبون: أحمد بن يوسف بن محمد بن مصطفى</td></tr>
+      <tr><td>يوم فتح طرابلس</td><td>14 أغسطس 1551 (فيلا)<sup class="c"><a href="#s11">11</a></sup></td><td>15 أغسطس 1551 / 12 شعبان 958 (TDV)<sup class="c"><a href="#s4">4</a></sup></td><td>يُكتب «14–15 أغسطس» حتى الحسم</td></tr>
+      <tr><td>يوم وصول نجيب باشا</td><td>ظهور الأسطول 25 مايو 1835<sup class="c"><a href="#s5">5</a></sup></td><td>النزول إلى البر 27 مايو، والاعتقالات في 28<sup class="c"><a href="#s3">3</a></sup></td><td>لا تعارض حقيقي: وصول ثم إنزال</td></tr>
+      <tr><td>«أول رئيس وزراء لليبيا»</td><td>أرتوچ نقلاً عن كاواس: سعد الله قول أوغلو، من كراغلة طرابلس، أول رئيس وزراء للمملكة<sup class="c"><a href="#s1">1</a></sup></td><td>أول رئيس وزراء للمملكة (ديسمبر 1951) هو محمود المنتصر</td><td>حُسمت: سعد الله قول أوغلو، المولود في درنة، رأس حكومة إمارة برقة حتى وفاته في 28 مايو 1952. العبارة خلط بين الحكومتين <span class="tag t-doc">موثق</span><sup class="c"><a href="#s14">14</a></sup></td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="sources">
+  <h2>المصادر</h2>
+  <ol class="src">
+    <li id="s1">Nevzat Artuç، «<span class="lt">Trablusgarp’ta Kuloğulları Teşkilatının Lağvedilmesi Meselesi</span>»، مجلة كلية الآداب بجامعة سليمان دميرel، العدد 40 (مايو 2017)، ص 51–65. يعتمد على وثائق الأرشيف العثماني: <span class="lt">Y.MTV 51/56, 51/74; YEE 122/3; Y.PRK.BŞK 25/43; Y.PRK.KOM 8/6; Y.PRK.UM 41/113</span>. نسخة في الأرشيف، و<a href="https://dergipark.org.tr/tr/download/article-file/321230">على DergiPark</a>.</li>
+    <li id="s2">Ahmet Kavas، مادة «<span class="lt">Kuloğlu</span>»، موسوعة TDV الإسلامية، ج 26 (2002)، ص 359–360. <a href="https://islamansiklopedisi.org.tr/kuloglu--garp-ocaklari">الرابط</a>.</li>
+    <li id="s3">Robert Mantran، مادة «<span class="lt">Karamanlı</span>»، موسوعة TDV الإسلامية، ج 24 (2001)، ص 451–453. <a href="https://islamansiklopedisi.org.tr/karamanli">الرابط</a>.</li>
+    <li id="s4">مادة «<span class="lt">Trablusgarp</span>»، موسوعة TDV الإسلامية. <a href="https://islamansiklopedisi.org.tr/trablusgarp">الرابط</a>.</li>
+    <li id="s5">İbrahim Kılıçaslan، أطروحة ماجستير عن التدخل العثماني في طرابلس 1835، جامعة سابانجي (2019). <a href="https://research.sabanciuniv.edu/id/eprint/39235/1/10221488_ibrahimKilicaslan.pdf">الرابط</a>.</li>
+    <li id="s6">Ahmet Kavas، «<span class="lt">Kuzey Afrika’da Bir Osmanlı Nesli: Kuloğulları</span>»، <span class="lt">Osmanlı Araştırmaları</span>، العدد 21 (2001)، ص 31–68. <a href="https://dergipark.org.tr/tr/download/article-file/112434">الرابط</a>.</li>
+    <li id="s7">«<span class="lt">Trablusgarp Eyaleti: Karamanlılar Dönemi (1711–1835)</span>»، أطروحة دكتوراه، جامعة إسطنبول (2016). <a href="https://nek.istanbul.edu.tr/ekos/TEZ/55040.pdf">الرابط</a>.</li>
+    <li id="s8">Kolawole Folayan، <span class="lt">Tripoli During the Reign of Yusuf Pasha Qaramanli</span>، أطروحة دكتوراه، SOAS (1970). <a href="https://soas-repository.worktribe.com/output/387027/tripoli-during-the-reign-of-yusuf-pasha-qaramanli">الرابط</a>.</li>
+    <li id="s9">Office of the Historian, U.S. Department of State، صفحة ليبيا؛ و Rachel Simon، «<span class="lt">Italo-Turkish War 1911–1912</span>»، <span class="lt">1914-1918-online</span>. <a href="https://history.state.gov/countries/libya">الرابط 1</a> · <a href="https://encyclopedia.1914-1918-online.net/article/italo-turkish-war-1911-1912/">الرابط 2</a>.</li>
+    <li id="s10">«شجرة كوارغلية مصراتة»، ملف HTML في أرشيف المشروع (مجلد كراغلة). سجل أنساب محلي، المصدر الأصلي لجمعه غير مذكور في الملف. وامتدادها لبقية المدن من خريطة ذهنية في SimpleMind أرسلها صاحب المشروع. وللإطار القبلي: دراسة «<span class="lt">Tribe and state in the history of modern Libya</span>»، <span class="lt">Cogent Arts &amp; Humanities</span> (2016). <a href="https://www.tandfonline.com/doi/full/10.1080/23311983.2016.1183278">الرابط</a>.</li>
+    <li id="s11">مجموعة بحث «مشروع درغوت باشا» في الأرشيف، المحوران 024 و025 (حصار طرابلس 1551 وإدارتها الأولى)، المعتمدان على دراسة Andrew P. Vella ومادة TDV.</li>
+    <li id="s12">Enrico De Agostini، <span class="lt">Le popolazioni della Tripolitania</span>، المكتب السياسي العسكري، طرابلس 1917، الجزء الأول. <a href="https://archive.org/details/DeAgostiniPopolazioniDellaTripolitaniaParteUno">أرشيف الإنترنت</a>. كل المطابقات في هذه الصفحة من النص الإيطالي الأصلي، لا من الترجمة العربية «سكان ليبيا» التي فيها تحريف. مصدر استعماري، أرقامه تقريبية. القراءة والمطابقة من <a href="https://claude.ai/artifact/99qYJ93i8izugiiG9fAM4b">تقرير «الكراغلة في سجلات 1917»</a>.</li>
+    <li id="s13">Francesco Beguinot، مادة «<span class="lt">Cologhli</span>»، <span class="lt">Enciclopedia Italiana</span> 1931. <a href="https://www.treccani.it/enciclopedia/cologhli_(Enciclopedia-Italiana)">الرابط</a>.</li>
+    <li id="s14">«<span class="lt">Orhan Koloğlu’nun Basın Tarihine Katkıları</span>»، <span class="lt">Etkileşim</span> 2020، مع قرار مجلس الوزراء التركي <span class="lt">BCA 30-18-1-2/121-101-20</span> (23.01.1950). <a href="https://dergipark.org.tr/tr/download/article-file/1336460">DergiPark</a>.</li>
+  </ol>
+  <div class="callout blue">
+    <h3>ما لم يُستخدم بعد من الأرشيف</h3>
+    <p>هذه الكتب موجودة في مجلد «كراغلة» لكنها صور ممسوحة بلا نص قابل للبحث، فلم تدخل في هذه الصفحة. تحويلها بالتعرف الضوئي (OCR) هو الخطوة التالية الأعلى قيمة:</p>
+    <ul class="gaps">
+      <li>محمود ناجي، تاريخ طرابلس الغرب.</li>
+      <li>التطور السياسي والاجتماعي في ليبيا 1835–1882.</li>
+      <li>ليبيا في العهد العثماني الثاني 1835–1911.</li>
+      <li>فاروق حبلص، أبحاث في تاريخ ولاية طرابلس إبان الحكم العثماني من خلال الوثائق العثمانية.</li>
+      <li>المنازل المحاسنية، والتحفة النابلسية (رحلات القرن 17 إلى طرابلس).</li>
+    </ul>
+  </div>
+</section>
+
+<footer>أُعدّت من أرشيف مشروع الكوارغلية ومصادر مرجعية مفتوحة · نوفمبر 2026 · الوسوم تعكس حالة التحقق وقت الإعداد.<br><b>جميع الحقوق محفوظة © مؤسسة قُمّت – د. رجب البربار</b></footer>
+</div>
+
+<script>
+var L = [{"n": "مصراتة", "st": "doc", "pop": "≈ 17,000", "why": "دي أغسطيني 1917: «أقوى الكتل وأكثرها تماسكاً». الشجرة مطابَقة قبيلةً قبيلة أدناه.", "sub": [{"n": "الرملة", "sub": [{"n": "أولاد محمود الرومللي", "p": "4 لحمات", "g": [{"l": "لحمة 1", "c": ["باشاغا", "خضر", "قشقش", "الطرد", "عصمان", "جطلاوي", "قنوده", "عيبلو"]}, {"l": "لحمة 2", "c": ["بوزيان", "بوليفه", "بومديس", "بودينه", "عبدالحليم", "حبيل الأحول", "ارحيم", "شعيب", "اسماعيل", "شكاب"]}, {"l": "لحمة 3", "c": ["قلاي", "مخلوف", "القصير", "القاضي", "باعور", "البكوش", "الرقيق"]}, {"l": "لحمة 4", "c": ["بوتره", "اخضر"]}, {"l": "مجموعة للمراجعة", "c": ["دوره", "ديلاوي", "زعيليك", "زين", "احميده", "جراي", "سويد", "آغا محمد سويد"]}], "m": 1}, {"n": "أولاد بابا الرومللي", "g": [["بابا", "رحيل", "القايد", "الكرامي", "احريب", "اشكنه"], ["المدولي", "الاخرش", "انبيق", "الاخرش انبيق", "البكوش", "الجمل", "الحرفة", "مادي", "درناوي", "الرطب", "ابشير", "مامي"], ["سقوطري", "نطاح", "رويّص", "شلوف مامي", "شلوف", "زبته", "سطا", "سطي"], ["الشاوش", "بوقديده", "الصبي"], ["طبنجي", "طروق", "ابي حنك", "فنيني", "المدير", "عصمان", "عيميش", "بن عصمان", "مادي", "عوض"], ["طوبسه", "ضانا", "ساسي", "دغمان", "حمودة", "حمزه", "كريّم", "جنات", "جعفر", "بن عثمان", "بن رمضان", "اميمه", "الهني"]]}, {"n": "أولاد فاتوم الرومللي", "g": [["الكرغلي", "الرملي", "التركي", "ظريف", "ابوعود", "عبدالجليل", "المصراتي", "اسميو", "قنيبر", "العود", "العجيل", "اطيوش", "غليو", "قلوص", "حواس", "هريش", "فتاتيت", "شبوش", "نعمان", "رشدان", "صول"]]}, {"n": "أولاد مرابط الرومللي", "g": [["شرود", "مدهم", "محمود موسى", "مجدوبه", "الرملي", "الاحول", "الأزرق", "لامين", "بلتو", "قرطي", "بن عطيه", "الحاج", "عبدالخالق", "موسى (هريو)", "سطي", "شاكه", "شكرونه", "شيشيو", "اخليل", "كور"], ["أعمى", "آغا محمد الكور", "دوشي", "عقيلة", "بن زقطر", "فرحات", "المرابط"]]}, {"n": "أولاد كريره الرومللي", "g": [["التائب", "سكير", "صفطه", "ابشير", "ابوشوشه", "جحاوي", "شابه", "ساطي", "اقلوص", "عليلش", "باكير", "بعزق", "الترجمان"]]}], "st": "name", "why": "تطابق في الاسم: لحمة «أولاد محمود» تحت الرملة في سجل 1917."}, {"n": "يدر", "sub": [{"n": "الأدغم", "sub": [{"n": "أولاد سالم", "g": [["الشباح", "قمباج", "باشا آغا", "لاغا", "الأحرش", "المحجوب", "عصمان", "العضاني", "عابدي", "العراق", "الكيخيا", "الشقعابي", "الشكماك", "الختال", "كنيمو", "العالم (من كنيمو)"], ["أبوسنينة", "الشيباني", "الاحول", "بن رمضان", "فرعاس", "عقيلة", "أبوطلاق", "النعاس", "أبوسن", "الاحرش", "الطحش", "ساسي", "القذافي", "بن حمودة", "أبوراوي", "أبوفناشة", "الفطيسي", "الترجمان", "الكاديكي"]]}, {"n": "أولاد الحاج علي", "g": [["الأرباح|سيدي مبارك", "الشريف المغربي", "بن زير", "بن حميد", "شقلوف", "الأحمر", "احميدة", "ميمون", "البهلول", "كنيمو"], ["احليق", "الحداد", "الحشاني", "قريضة"]]}, {"n": "أولاد رجب الرجوبات", "g": [["الرطب", "الكبير (خليل)", "المازق", "القريد", "الدويك", "الرجوبي", "الفقيه", "المهرك", "ذهب", "اسميو", "الطقيرة", "قرطع"], ["مادي", "الشيباني", "الشقعابي", "الزيداني", "الشكماك", "خليل (الصغير)"], ["علي", "الغزال|أولاد بودبوس"]]}]}, {"n": "السواحلية", "g": [["أولاد مفتاح", "أولاد مرابط", "أولاد المغربي", "أولاد مصيبيح", "أولاد عمار (السويكني)"], ["بورقبة", "درناوي", "حمير", "الشيباني", "بن رابعة", "طقوق", "السيوي", "إسماعيل", "انبيص", "الزرمي", "الدبيبة", "الشاوش", "الجديد", "أبوسته", "جويليك"]]}, {"n": "التواكلية", "g": [["وريد", "الكرو", "بن وفا|سكرة", "الفرجاني", "ابوزريبة"], ["فتوش", "جحا", "الشويرف", "احنيو", "المبقع", "فاندي", "اجويعان", "أوريث", "جابة", "المطروح", "عامر", "بن وفاء", "طشيشة", "الجهيمي", "قرطع", "قرقر", "الرهيول"]]}, {"n": "القرانجية", "g": [["العريق", "زينوبة", "قليصة", "الزعلوك", "حمودة"]]}], "st": "name", "why": "تطابق في الاسم: السجل يسميها صراحة «القبيلة الكرغلية يدّر»."}, {"n": "البلابلة", "sub": [{"n": "الفوقيين", "g": [["أولاد موسى", "أولاد السويح", "القنيدي"]]}, {"n": "اللوطيين", "g": [["أولاد بن فرهاد", "بن عاشور", "عبد الباري", "الحاج"]]}], "st": "open", "why": "لم تُفحص بعد في جداول مصراتة 1917."}, {"n": "قرارة", "sub": [{"n": "الدرامشة", "g": [["درميش^", "جهان", "الجطلاوي", "المالكي", "فكرون", "معيو", "الاشلم", "الملحق", "العايب", "ابوجناح", "زقوط", "موسى", "طريبة"], ["المالطي"]]}, {"n": "أولاد بن خضورة", "g": [["خضورة", "بادي^", "حسونة", "الصغير", "هب الريح", "الزريدي^", "الصادي", "أبو ودن"]]}, {"n": "المجاريب", "g": [["المجراب", "لامين^", "سميو", "بالقايد", "الكرشيني", "حمزة"], ["الاسطى"]]}], "st": "fam", "why": "تطابق في العائلات: درميش، بادي، لامين، الزريدي في حي القرارة سنة 1917."}, {"n": "المقاوبة", "g": [["الفقيه علي", "الحاج حسن", "بيت المال", "التيك (جمع تيكة)", "النواصف", "أولاد حميدة", "المنقوش", "الكبير", "أبي قرين", "الأصفر"]], "st": "open", "why": "لم تُفحص بعد في جداول مصراتة 1917."}, {"n": "الفراطسة", "g": [["الأبيض", "الجبالي", "بريكة", "الجمل", "الأخطل", "الربيعي شحم", "الخضر", "المايل", "الفره", "الخضر", "المايل", "الفره"]], "st": "open", "why": "لم تُفحص بعد في جداول مصراتة 1917.", "note": ["تُقدّر في السجل الأصلي بنحو 470 نسمة. الأبيض والجبالي وبريكة والجمل في منطقة الفراطسة، والأخطل والربيعي شحم في سيدي فتح الله."]}, {"n": "الشراكسة", "sub": [{"n": "الشركسي", "g": [["أولاد أحمد الشركسي|سيدي أبو شحمة وسيدي مبارك", "المحاشي|سيدي أبو شحمة", "أولاد بن رجب|سيدي أبو شحمة", "أولاد بن عفط|سيدي مبارك", "الجريوات|سيدي مبارك", "الرمالية|سيدي مبارك والسوالم", "الحلوم|بزليتن"]]}, {"n": "الحمادة", "g": [["أولاد محمد|الفراطسة ورأس الماجن", "بارود|الفراطسة ورأس الماجن", "أبي نجيم|الفراطسة ورأس الماجن", "البكور"]]}, {"n": "الشنوبات والبالات", "g": [["شنيب|البالات والزعايية^", "شفتر", "بلاعو^", "بالة|البالات والزعايية^", "الخضر|سيدي أبو شحمة"]]}], "st": "fam", "why": "تطابق في العائلات: شنيب، بلاعو، بالة في حي البلاط سنة 1917، وفرع في زليتن «كراغلة قادمون من مصراتة»."}, {"n": "الدرادفة", "sub": [{"n": "النواصف", "g": [["الشكاشكة", "أولاد أبي زريدة", "الرويسات", "الغرابلي"]], "m": 1}, {"n": "الرضاونة", "g": [["أولاد القن", "العصارصة", "بادش"]], "m": 1}, {"n": "المعاتقة", "g": [["أبي رقيبة", "أولاد الشامي", "الدنانعة", "أولاد كركوف"]], "m": 1}, {"n": "أولاد رجب", "g": [["أبو سليلة^", "الدريزي^", "الشاوش^"]], "m": 1}, {"n": "السقائف", "g": [["الحويتلي", "القاضي", "حيمة"]], "m": 1}], "st": "full", "why": "تطابق تام مع سجل 1917: اللحمات الخمس نفسها (≈1,300 نسمة)."}, {"n": "راس علي", "sub": [{"n": "الحاج سليمان", "p": "رأس علي"}, {"n": "النيحوي", "p": "رأس علي"}, {"n": "حميدة", "p": "رأس علي"}, {"n": "أبي شيبة", "p": "الرويسات"}, {"n": "طنقور", "p": "السكيرات"}], "st": "out", "why": "«راس علي» اسم حي في سجل 1917، وليست ضمن قائمة القبائل الكرغلية الحديثة."}, {"n": "الضراطة", "g": [["أبي القاسم|الكواتي", "الحاج علي|الكواتي وسيدي أبي الرباط", "الحاج عبد الله|الكواتي", "الرقاني|الكواتي", "التهامي|سيدي أبي هادي", "الضراط|القوشي"]], "st": "out", "why": "ليست ضمن قائمة القبائل الكرغلية الحديثة؛ لم تُطابق."}, {"n": "الجهانات", "sub": [{"n": "أولاد خريف", "g": [["القايد سعد^", "زغينين", "خريف", "البرقلي", "حسونة"]]}, {"n": "المساترة", "g": [["اللديد", "اللاس", "القلت", "اعبيد", "الصيد", "باكير"]]}, {"n": "جهان", "g": [["شعبان", "الفورتية^", "قارش", "الشلتات", "ديوكة", "مبروك", "خشيم"]]}, {"n": "الصلالبة", "g": [["الصلابي", "الصغير", "السوسي^", "الشويرف", "الباروني", "البكوش"]]}], "st": "fam", "why": "تطابق في العائلات: القايد سعد، الفورتية، السوسي تحت الجهانات سنة 1917."}, {"n": "الزوابي", "g": [["أبي شوفة", "غميم", "بن شتيوي", "الدلنسي", "بن قورجة"]], "st": "open", "why": "لم تُفحص بعد في جداول مصراتة 1917."}, {"n": "الشواهدة", "sub": [{"n": "قليوان", "g": [["فروكة", "الحار", "كرسم", "مدني", "فريفر", "الغيزواني", "بوهم داب", "صويد", "العصودي", "النوال"]]}, {"n": "الكبتي", "g": [["بالحاج محمود بن يوسف"]]}, {"n": "الطيناشي", "g": [["البرقلي", "القاضي", "الجي", "زهمولة", "الغسري", "بورأس", "قمبيش", "باوة", "الزكرة", "بالخير", "مربولهي"]]}, {"n": "السنكي", "g": [["الحوتي", "نونا"]]}, {"n": "بوشحمة", "g": [["السمين", "اسليم", "الطشة", "الشاوش", "شعبان", "وزتية؟", "الشك", "الكورة"]]}, {"n": "القدارية", "g": [["اركيوة", "الرايس", "اللاهي", "حامد", "التريكي", "اعمورة", "علية", "ابريك", "الحنوني"]]}, {"n": "الحاج عمر", "g": [["قريو", "الهش", "قللو", "اعنيبة", "بلوزة", "الغليظة؟", "الزواري", "الشرقاوي", "سويسي"]]}, {"n": "الحاج", "g": [["محمد علي", "بوغلين", "الكروي", "حبارة", "الحنفوكي", "بالشيخ", "كرشيدة", "الفقي"]]}, {"n": "حمد", "g": [["الطالب", "شعيب", "القط", "شرمدو", "الأجطل"]]}, {"n": "أبو ليفة", "g": [["الازرم؟", "زرزاح", "البلع؟", "المودة؟"]]}, {"n": "عاشور", "g": [["البيرطنا"]]}, {"n": "التركي", "g": [["الشنطي", "المجعي", "لامين", "الشاوش"]]}], "st": "name", "why": "تطابق في الاسم: السجل يجعل عباد والشواهدة والمقاصبة «من أصل واحد»."}, {"n": "عباد", "g": [["معافى^", "طرينة^", "أبيشويقير^", "البيدي^", "قرقوم^", "مراد^", "قدح^", "صوان^"]], "st": "full", "why": "تطابق تام مع سجل 1917: عائلات عباد الثماني نفسها (≈1,100 نسمة)."}, {"n": "المقاصبة", "g": [["شكلاوون^", "المجيبري^", "رفيدة^", "الحاج رجب^", "حقة^", "زرزاح^", "بن عاشور^", "فيدان^", "الأجطل^", "أبي صيدة^"]], "st": "full", "why": "تطابق تام مع سجل 1917: العائلات العشر نفسها (≈1,000 نسمة)."}]}, {"n": "طرابلس الكبرى", "st": "doc", "pop": "عائلات داخل الأحياء", "why": "سجل 1917 يسم عائلات بعينها «كرغلية» داخل أحياء المدينة، ويذكر النواحي الأربع (المنشية والساحل والرقيعات والعلاونة). المعلَّم ^ ورد في السجل.", "sub": [{"n": "كوارغلية طرابلس الأصليون بالحجج", "sub": [{"n": "محلة البلدية وكوشة الصفار وباب البحر", "g": [["القره مانلي", "التوغار", "قورجي", "الزميرلي", "بن محمود", "الكاجيجي", "أنديشه"]]}, {"n": "باش كلفة", "g": [["القره مانلي", "التوغار", "قورجي", "زميت", "الخوجه^"]]}, {"n": "محلة أبي الخير وحومة ميزران", "g": [["كوسه", "اليازجي", "باشاغا", "القرمانلي", "التوغار", "زميت", "بيت المال", "التركي"]]}, {"n": "محلة الظهرة وشارع الشط", "g": [["باكير", "الدغيس|شارع الشط", "التركي|شارع الشط", "العريبي|شارع الشط", "النوابيل|شارع الشط", "الحمزات|شارع الشط", "التوبجي|شارع الشط", "بن جمعة|شارع الشط"]]}, {"n": "زاوية الدهماني", "g": [["بن الفقيه", "بن قرواش", "شرف الدين", "بن سليمان", "الكشيك", "بيزان^", "القزقو"]]}, {"n": "مقطع الحجر والشارع الكبير", "g": [["السوداني", "التوبجي", "أبي ظهير", "محمد علي", "الخوجه^", "الساقزلي", "البرجي", "نشنوش", "بنغازي", "الزويكي", "مسلم"]]}, {"n": "شارع بن عاشور وشارع سيدي وشارع الزاوية", "g": [["بك درنه", "بن الحاج", "بن سعيدان", "المجبر", "بن بركه", "المجراب", "الأرناؤوط", "بن رمضان^", "العميش", "الخوجه^", "قارابيتية", "بن طالب^", "بيزان^"]]}, {"n": "شارع البلوك وشارع أبي هريدة وشارع الصريم", "g": [["الصرارعي^", "القبطان^", "بن وهاب^", "بن مولاهم", "ابن لارقة^", "ابن لامه^"]]}, {"n": "العمروس", "g": [["الفرارحة", "البزازكة", "الماكشالية", "الشلينات", "الجرانزة", "الوليدات", "القسامنة", "الهنكات", "الدوالي", "البيوكات", "القارات (كاره)", "الأرناؤوط", "المالامالية", "المرايلة", "الشعابنة", "أولاد القرابوللي", "الدرانوة", "أولاد بيرام", "أولاد بن سليمان", "الأصفار", "الرمامشة", "أولاد الغرطاس", "الغواي", "خليل", "قنبور", "بشية"]]}, {"n": "الهنشير", "g": [["بيت المال", "الدالي", "الدراولة", "القسامنة (قاسم آغا)", "المويسات", "الصوالحية", "النجاجرة", "الشواليب (شالابي)", "البيوكات|العمروس"]]}, {"n": "النوفليين", "g": [["الغويلات", "الاستانكولية (كوسة)", "العصامنة", "بن عليوة", "النوابيل", "الطبابلة", "الكاديكي"]]}, {"n": "السوالم", "g": [["دازة (بن حليم)", "الشواليب", "الشناقرية", "العصامنة", "الكراكشة", "التركمان", "الإزميرليون"]]}, {"n": "أولاد بالحاج", "g": [["الرجوبات", "البعيرات", "الصواقيل", "الزقاطيط", "أولاد أبي ذريعة", "أولاد أبي الحاج", "الزعيكات", "الزرنازي", "المغربي", "سويدان", "زنبوزي"]]}, {"n": "الهجارسة والتجبيون؟ وعرادة وجامع القريو وزناتة", "g": [["أولاد بن الآغا", "التواكيل", "الشبابتة", "أولاد التركي (الجلاصيون والثوابت)", "القصائدية", "الكراكشة", "الزلافيق", "الويفات", "أولاد قرقمان"]], "note": ["ومعهم عائلات من مناطق أخرى."]}, {"n": "سهل الجفارة وقماطة", "g": [["أولاد السوقي", "أولاد إبراهيم"]], "note": ["يسكنون في القصبات المركز وقرى مستدارة وبني ليث."]}, {"n": "تاجوراء", "why": "سجل 1917: قبيلة «الكراغلية» 450 نسمة من 6,440، ولحماتها مطابقة.", "g": [["العصامنة^|حي المشاي", "العثامنة^|حي العثامنة", "أولاد التركي^", "أولاد الكاتب^", "النواكلية", "الربائع^"], ["الأزرق", "عريبي", "الغرياني", "أولاد بن رجب", "البربار"]]}, {"n": "جنزور", "why": "سجل 1917: 140 كرغلياً من 7,230.", "g": [["المشارقة", "التريكي", "الدالي", "ميدان سويد", "القزداغلي (شائب العين)", "الأرناؤوط"]]}, {"n": "القره بوللي"}]}, {"n": "كراغلة المدن الأخرى المقيمون في طرابلس", "note": ["أماكن السكن المذكورة: بلدية عين زارة (الفرناج، السبعة، صلاح الدين، حي دمشق، الحي الجامعي، السدرة، الحمودات، القرقني، المشتل، الحاراتي، الكحيلي، الخلة، القبائلية، الشيخان، فطرة، مثلث وادي الربيع، القيو)، وبلديات أبو سليم وسوق الجمعة وحي الأندلس وتاجوراء وجنزور والقره بوللي."]}]}, {"n": "الزاوية", "st": "doc", "pop": "566", "why": "سجل 1917: «كراغلية العزّة» 341 (أولاد الحاج، أولاد مصطفى) و«كراغلية علّة» 225 (البشانة، البواكير)، ويُلحق بهم «أولاد موسى» 943 وهم عرب من الجواري. «العوسج» و«ديلة» في الشجرة ليستا «العزّة» و«علّة»، فبقيتا رواية محلية؛ المعلَّم 1917 هو أسماء اللحمات فقط.", "sub": [{"n": "أولاد الطويل", "g": [["الأغواج", "الدبادبة", "الآغا", "المسارتة", "عصمان", "بلحاج", "فحيل البوم"]]}, {"n": "أولاد سالمة", "g": [["أولاد حسن", "أولاد علي", "أولاد عمر"]]}, {"n": "وسط بلحاج", "g": [["أولاد عجينة", "الأصباع", "القزاطي", "اللوالية", "المدادحة"]]}, {"n": "الوسطيون (الأعور)", "g": [["بن عثمان", "أولاد زميرلو", "الشواش", "الحبائلية", "أولاد خليل (السوري)", "الكواديخ", "أولاد نابي", "أولاد مامي"]]}, {"n": "الزمامنة", "g": [["أولاد الآغا", "أولاد حسن"]]}, {"n": "كوارغلية ديلة", "sub": [{"n": "البشانة والبواكير", "m": 1, "g": [["برق", "باشا"]]}]}, {"n": "كوارغلية العوسج", "sub": [{"n": "أولاد الحاج وأولاد مصطفى", "m": 1, "g": [["حمزة", "العوزي"]]}]}, {"n": "أولاد موسى (منضمّون)", "m": 1, "g": [["الأسود", "الشرف", "الحبابسة", "الكردة"]]}]}, {"n": "صرمان", "st": "loc", "why": "لم يُعثر عليها بعد في سجل 1917.", "g": [["السوري", "والي"]]}, {"n": "غريان والجبل الغربي", "st": "part", "pop": "100 (غريان)", "why": "سجل 1917 يذكر «أولاد مراد» في غريان: 100 كرغلي «مستقرون في كهوف». بقية الجبل لم تُطابق.", "sub": [{"n": "الزنتان", "g": [["الكفالي", "الصاكالي", "التركي"]]}, {"n": "تغرنة", "g": [["أولاد رجب", "الكلابشة", "الشريواني", "أولاد رحومة", "التواجير"]]}, {"n": "القواسم ووسط غريان", "g": [["أولاد مراد^", "كعبار", "شيمة", "بيزان", "كشلاف", "برشان", "أولاد جاهلية"]]}, {"n": "ككلة", "g": [["التركي", "المدفعي"]]}, {"n": "يفرن", "g": [["التركماني", "عاصيم"]]}, {"n": "الرياينة", "g": [["الزنبوزي"]]}]}, {"n": "زليتن", "st": "doc", "pop": "2,800", "why": "سجل 1917: فرع «الكراغلية» 2,800 من نحو 33 ألفاً، ومن المسارتة «الشراكسة، كراغلة قادمون من مصراتة». لحمات الفرع لم تُطابق بعد اسماً اسماً.", "sub": [{"n": "أولاً: الغويلات وبن حليم", "sub": [{"n": "عائلة بن حليم", "g": [["بن حليم", "حليم", "عبد الحليم", "بن والي", "عصمان", "التير", "ابشينة", "السويحلي", "التونسي", "الشركسي", "بن حسين", "بن ميلاد", "الأبلق", "حويل", "الأشهب", "الطرش"]]}], "g": [["اغويلة", "عصمان", "الأسطي", "مامي", "الرايس", "الصويعي", "احديدان", "أبو كرحومة", "بن هايلة|طرابلس", "بن عمر", "الطالب", "التكماك", "الصقر", "الحنبلي", "أبو شعالة", "العيساوي", "الشين|طرابلس", "السويلمات|طرابلس", "البكوش", "دريهيب|طرابلس", "العضول|طرابلس", "أبو عوزة", "اقنيجيوة", "المدب", "الحاجي", "المصري", "بن شعبان", "الفاريك", "الرطب", "السطي", "قنفود", "باكير", "الأعمى", "البحبوح", "الشطن|طرابلس", "بن ميلاد", "ساسي", "الشيلابي", "الغويلي", "الكبازي", "الشحومي|مصراتة", "ابحور", "الأطرش", "سويلم"]]}, {"n": "ثانياً: أبو فانة ومقدام", "sub": [{"n": "أبو فانة", "g": [["فرحات", "بن محمود", "بن شعبان", "الدبرزي", "أبو عايشة", "الديك", "الأبيض", "هامان", "هولة", "كسكاس", "إدريس", "الكازاغلي", "سعادة", "الفرادي", "آغا", "البوفاني", "أبو عزوم", "فرعون", "الخلاب", "عصمان", "الهواري", "العفيص", "السفاقسي"]]}, {"n": "مقدام", "g": [["البربار", "القميطي", "الشاوش", "الكرغلي", "العجيل"]]}, {"n": "ناصف", "g": [["بن هندر", "هرهور", "والي", "أبو حلفاية"]]}]}, {"n": "ثالثاً: سند الرايس", "sub": [{"n": "سند الرايس", "g": [["أبو خرطوم", "العادي", "الأقفر", "أبو شقرة", "زورة", "اعوينات", "البريكي", "درويش", "أبو ربيقة", "أبو قليدة", "شعبة", "السيوي", "مامي", "المقرحي", "الضبع", "الجطلاوي", "عصمان", "العقاب", "احميدة", "التومي"]]}, {"n": "بن صوفية", "g": [["دعوب", "قنود", "الرشاح", "الجعيدي", "دقة", "القهواجي", "خليل", "انديشة", "الصاري", "بن والي", "صاديق", "الرماش", "عزيز", "المبقع", "غموقة", "رمانة", "الشويهدي", "الجرو"]]}]}, {"n": "رابعاً: الانتماء", "g": [["الواعر", "ميحاط", "الترهوني", "محجوب", "هنية", "الزواوي", "الزوبي", "المبقع", "النحايسي", "انويدر"]]}]}, {"n": "الخمس", "st": "doc", "pop": "1,488 + 162", "why": "سجل 1917: قبيلة «الكراغلية» في الساحل الأحامد 1,488 من 15,345، وكراغلة الخمس (لبدة) 162. لحمات الساحل مطابقة.", "sub": [{"n": "الخمس المركز", "g": [["السنانات", "أولاد عثمان", "أولاد عبد الله"]]}, {"n": "ساحل الأحامد", "g": [["الذبابحة^", "المويسات^", "الهرارمة", "الرمالية^", "التراكي", "الكازاداغلي", "الخمائر^", "الإسماعيلية^", "الدوالي^", "الفراطسة^", "البعيرات^", "المزادات"]]}]}, {"n": "مسلاتة", "st": "loc", "pop": "540 (1914؟)", "why": "السجل الأصلي يذكر 540 نسمة سنة 1914 ويحدد «محلة الكوارغلية» وسط القصبات. الرقم لم يُطابق بعد مع سجل 1917.", "note": ["يتركز الكراغلة وسط القصبات في بلدتهم القديمة «محلة الكوارغلية» أو «شارع الكوارغلية». ومنهم أسر فردية في سيندارة وبني ليث والسوادنية وأولاد حامد وبني مسلم وزعفران. كراغلة سيندارة وافدون من زليتن، وتذكر الرواية أن جد عائلة التركي وجد عائلة الديش تركيان."], "sub": [{"n": "أولاد إبراهيم", "g": [["آغا موسى", "البنداقو", "حميد", "بن مصطفى", "الفقي ميلاد", "زقيرة", "دنف", "الداودي (امطيريد)|السوادنية", "الدعبور|السوادنية", "الديش|السوادنية", "بسيبسو|بني ليث", "زاويلة|بني ليث", "كشين|بني ليث", "الهجين|بني ليث"]]}, {"n": "أولاد أحمد (أبو تركية)", "g": [["قدورة", "الشبة (السوقي)", "أبو شكيوة", "جعفر", "الطبال", "الأسطى", "الدعداع", "كاوص", "أولاد حسين"]]}, {"n": "الرجوبات", "g": [["نوم", "اشتيوي", "اللواش"]]}, {"n": "المرادات", "g": [["الكاش|بني مسلم", "كريستو|بني مسلم", "الكوجي|بني مسلم", "عصمان|بني مسلم", "قريرة|بني مسلم", "المجراب|بني مسلم", "اللاحلاحي|قرية مراد"]]}, {"n": "الذويبات", "g": [["الزياني", "الشيباني", "هليب", "سوف"]]}, {"n": "سيندارة", "g": [["ناصف", "حمزة", "بلعيد", "حميدة", "أبو حنيفة", "العسيكري"]]}, {"n": "أدنة", "g": [["عبد الله", "المكي", "رشيد الكورغلي"]]}, {"n": "عائلات كوارغلية أخرى", "g": [["الدهماني", "الصقر", "أبو الليل", "الزنيقري", "مخلوف", "المجدوب", "المساعيد", "التركي"]]}]}, {"n": "درنة", "st": "doc", "pop": "730 (1936)", "why": "تريكاني 1931: جماعتان في بنغازي ودرنة مجموعهما 4,250 «قادمتان من طرابلس الغرب». إحصاء 1936: 730 في مقاطعة درنة. العائلات نفسها لم تُطابق.", "g": [["المقصبي", "بوخيشيم", "الفرطاس", "الإمام", "قدور", "اخليفة", "أسطى عمر", "الغويل", "بوشرتيلة", "الهنشير", "الهريش", "الهرش", "الأعيرج", "المسلماني", "مكراز", "الضراط", "اكروش", "بادي", "زوبي", "قرداش", "برطوع", "الفريخ", "الأقطع", "بوشناق", "امحيميد", "الفيتوري", "اقطيشة", "الملاح", "الشويهدي", "الشاوش", "الزريدي", "الكرغلي", "مصلي", "الجرينة", "الصلابي", "مراد", "العايش", "رافع", "أسطى علي", "الشركسي", "اكريكش", "بوشناف", "اعمورة", "الغرياني", "الزغرات", "بن يونس", "صفار", "الرايس", "العزوزي", "زعطوط", "السويح", "ازقوقو", "اسنا", "الجمل", "بيت الزالط", "حمدون", "بية", "البوفاني"]]}, {"n": "بنغازي", "st": "doc", "pop": "323 (1936)", "why": "وجود موثق لكراغلة وافدين من طرابلس الغرب (تريكاني 1931؛ إحصاء 1936: 323 في بنغازي). التفاصيل العائلية رواية محلية.", "sub": [{"n": "كراغلة مصراتة في بنغازي", "note": ["القبائل الحاضرة: الزوابي، الدرادفة، الجهانات، البلابلة، الرملة، يدر، الشراكسة، راس علي، الضرارطة، المقاوبة، الشواهدة، الفراطسة، قرارة، الحدادة، عباد، الكواديك، المقاصبة.", "قائمة بأسماء أعيان معاصرين من الزوابي موجودة في الملف الخام ولم تُنشر هنا."], "sub": [{"n": "قرارة", "note": ["شيخهم في بنغازي: صلاح بادي."], "g": [["المالطي", "فكرون", "الجطلاوي", "جبران", "جهان", "الملحق", "بو جناح", "زقوط", "طرينة", "العايب", "موسى", "معيو", "الأشلم"]], "sub": [{"n": "المجراب", "g": [["لامين", "سميو", "بالقايد", "الكرشيني", "الأسطى", "حمزة"]]}]}]}, {"n": "قبيلة الأتراك", "g": [["القزقو", "اعمورة", "القنين", "التركي", "فارس", "عصمان", "الطواحني", "امقيطيف", "الساقزلي", "الخوجه", "سيالة", "القاضي", "قران", "الروكلي", "مفراكس", "بوشناق", "طرخان", "الإسكانجي", "بوحليقة", "الخضر", "المايل", "الفره"]], "sub": [{"n": "التراكي في كرسة", "g": [["احميدة"]], "sub": [{"n": "عائلة حسن", "g": [["بيت أبي هيبة", "بيت علي", "بيت صالح"]]}, {"n": "عائلة حسين", "g": [["بيت عبد الله", "بيت يوسف", "بيت احميدة"]]}]}]}, {"n": "كراغلة الساحل والخمس في بنغازي والجبل الأخضر", "g": [["الدالي"]]}, {"n": "كراغلة زليتن في بنغازي والجبل الأخضر", "g": [["البربار", "الكرغلي", "هولة", "آغا", "الدبرزي"]]}, {"n": "كراغلة الزاوية وغريان ومسلاتة في بنغازي", "g": [["فحيل البوم|من الزاوية"]]}]}, {"n": "الجبل الأخضر وطبرق", "st": "loc", "why": "رواية محلية؛ لم تُطابق.", "g": [["اعبيد|المرج", "الزواري|البيضاء", "دعوب|شحات"]], "note": ["طبرق: عائلات من كراغلة مصراتة، بلا أسماء في الملف."]}, {"n": "سرت", "st": "loc", "why": "رواية محلية؛ لم تُطابق.", "g": [["الكرامي|سرت والجفرة"]]}, {"n": "الجنوب (فزان)", "st": "loc", "why": "رواية محلية؛ لم تُطابق. الجفرة مذكورة بلا عائلات.", "g": [["بيت المال|سبها", "لاغا|مرزق", "عصمان|مجدول", "القرمانلي|زويلة"]]}];
+(function(){
+  var ST={doc:["t-doc","موثق بسجل"],part:["t-inf","موثق جزئياً"],loc:["t-loc","رواية محلية"],
+    full:["t-doc","تطابق تام 1917"],fam:["t-doc","تطابق في العائلات"],name:["t-inf","تطابق في الاسم"],open:["t-loc","لم يُفحص بعد"],out:["t-con","خارج القوائم"]};
+  function norm(s){return s.replace(/[ً-ْـ^]/g,"").replace(/[أإآ]/g,"ا").replace(/ة/g,"ه").replace(/ى/g,"ي").replace(/[؟()]/g," ").replace(/\s+/g," ").trim();}
+  function el(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e;}
+  function tag(k){var d=ST[k];return d?el("span","tag "+d[0],d[1]):null;}
+  var fam=0,doc=0;
+  function chip(raw){var p=raw.split("|");var nm=p[0];var c=el("span","chip");
+    if(nm.slice(-1)==="^"){nm=nm.slice(0,-1);c.classList.add("d");doc++;}
+    c.textContent=nm;c.dataset.k=norm(nm);if(/؟/.test(nm))c.classList.add("q");
+    if(p[1])c.appendChild(el("small",null,p[1]));fam++;return c;}
+  function grp(g){var items=Array.isArray(g)?g:g.c;var d=el("div","grp");if(!Array.isArray(g)&&g.l)d.appendChild(el("span","gl",g.l));items.forEach(function(x){d.appendChild(chip(x));});return d;}
+  function notes(n,box){(n.note||[]).forEach(function(t){box.appendChild(el("div","note",t));});}
+  function body(node,box){
+    if(node.why&&box.className!=="tbody")box.appendChild(el("div","why",node.why));
+    notes(node,box);
+    (node.g||[]).forEach(function(g){box.appendChild(grp(g));});
+    (node.sub||[]).forEach(function(s){var l=el("div","lahma");var n=el("div","lname",s.n);n.dataset.k=norm(s.n);
+      if(s.p)n.appendChild(el("small",null," · "+s.p));
+      if(s.m)n.appendChild(el("span","mk","1917"));
+      if(s.st){n.appendChild(document.createTextNode(" "));n.appendChild(tag(s.st));}
+      l.appendChild(n);body(s,l);box.appendChild(l);});
+  }
+  var tree=document.getElementById("tree");
+  L.forEach(function(c){
+    var f0=fam,d0=doc;var d=el("details","city");var s=el("summary");
+    s.appendChild(el("span","cn",c.n));if(c.st)s.appendChild(tag(c.st));var cp=el("span","cp");s.appendChild(cp);d.appendChild(s);
+    var b=el("div","tbody");if(c.why)b.appendChild(el("div","why",c.why));body(c,b);d.appendChild(b);
+    var parts=[];if(c.pop)parts.push("السجل: "+c.pop);parts.push((fam-f0)+" اسماً");if(doc-d0)parts.push((doc-d0)+" منها في 1917");
+    cp.textContent=parts.join(" · ");d.dataset.k=norm(c.n);tree.appendChild(d);
+  });
+  var stat=document.getElementById("stat");
+  var base=L.length+" منطقة · "+fam+" اسم عائلة · "+doc+" منها في سجل 1917";
+  stat.textContent=base;
+  var none=el("div","empty","لا يوجد هذا الاسم في الشجرة.");none.hidden=true;tree.appendChild(none);
+  var q=document.getElementById("q");
+  q.addEventListener("input",function(){
+    var v=norm(q.value);var hits=0;
+    tree.querySelectorAll(".hit").forEach(function(e){e.classList.remove("hit");});
+    tree.querySelectorAll("details.city").forEach(function(d){
+      if(!v){d.hidden=false;d.open=false;return;}
+      var any=d.dataset.k.indexOf(v)>-1;
+      d.querySelectorAll(".chip,.lname").forEach(function(c){if(c.dataset.k&&c.dataset.k.indexOf(v)>-1){c.classList.add("hit");any=true;hits++;}});
+      d.hidden=!any;d.open=any;
+    });
+    none.hidden=!v||tree.querySelector("details.city:not([hidden])")!==null;
+    stat.textContent=v?(hits+" نتيجة"):base;
+  });
+  document.getElementById("openAll").onclick=function(){tree.querySelectorAll("details.city").forEach(function(d){if(!d.hidden)d.open=true;});};
+  document.getElementById("closeAll").onclick=function(){tree.querySelectorAll("details.city").forEach(function(d){d.open=false;});};
+})();
+</script>
+
+</body></html>
