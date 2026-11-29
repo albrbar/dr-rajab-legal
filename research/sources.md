@@ -32,7 +32,7 @@
 | طرابلس الغرب رسالة | 1FKicsoWN-uou9LxY9M3oDFLo05Kcs377 | |
 | الجمهورية الطرابلسية (2) / (3) | 1zhYidv1gE9iO2Elh-4fHoXmm_jlF458w / 13qFfOH60RIx0iDtoCFvwUbUQ6X-nmW9I | |
 | قراءات في الجمهورية الطرابلسية | 1Bv_hbGRCqN7BiiPWLz2-bM4vtae7548z | |
-| دور فرسان مالطا في طرابلس الغرب | 1ynsvuAYbrgZdUOcvJng-lhLDK1j52sdZ | |
+| دور فرسان مالطا في طرابلس الغرب (= A. P. Vella، مقالة إنجليزية، Melita Historica 6(4) 1975، ص362–381) | 1ynsvuAYbrgZdUOcvJng-lhLDK1j52sdZ | دراسة؛ أصلها Bosio |
 | سكان ليبيا ج2 برقة | 1ejvQ-xiwM3kQS7_SGDDWKZJXWMXRhvr3 | |
 | سكان ليبيا الجزء الثاني | 1-dgshAsjtAGYtPWLne92iiEnYtvC9KYo | |
 | عهدي | 1W6PxMwgw0rHhtX_6gy_HHPkoRRChdYWo | |
