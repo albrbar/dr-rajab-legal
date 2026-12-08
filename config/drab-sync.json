@@ -1,0 +1,39 @@
+{
+  "system": "DRAB Document Backup",
+  "version": "0.1.0",
+  "source_of_truth": {
+    "provider": "GitHub",
+    "repository": "albrbar/dr-rajab-legal",
+    "branch": "main",
+    "path": "docs/DRAB/DRAB-Digital-Ecosystem-and-Skills-Roadmap.md"
+  },
+  "direction": "one_way_outbound",
+  "targets": {
+    "box": {
+      "enabled_when_secret_present": "BOX_ACCESS_TOKEN",
+      "folder_id": "445254028389",
+      "status": "folder_exists_credentials_not_configured"
+    },
+    "dropbox": {
+      "enabled_when_secret_present": "DROPBOX_ACCESS_TOKEN",
+      "folder_path_secret": "DROPBOX_FOLDER_PATH",
+      "status": "destination_folder_not_confirmed"
+    },
+    "onedrive": {
+      "enabled_when_secret_present": "ONEDRIVE_ACCESS_TOKEN",
+      "folder_path_secret": "ONEDRIVE_FOLDER_PATH",
+      "status": "folder_to_be_created_or_selected"
+    },
+    "notion": {
+      "page_id": "430dc8c1-ad23-815a-897b-e5a1dfeb4af0",
+      "status": "managed_via_notion_connector_not_github_actions"
+    }
+  },
+  "guardrails": {
+    "allowlisted_files_only": true,
+    "delete_remote_files": false,
+    "move_remote_files": false,
+    "bidirectional_sync": false,
+    "patient_data_allowed": false
+  }
+}
